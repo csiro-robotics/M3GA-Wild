@@ -11,7 +11,7 @@
 <a href='https://arxiv.org/abs/2609.23003'><img src='https://img.shields.io/badge/arXiv-M3GA--Wild-red?logo=arxiv' alt='Paper arXiv link'></a>
 <a href='https://csiro-robotics.github.io/M3GA-Wild'><img src='https://img.shields.io/badge/Project_Page-M3GA--Wild-green?logo=github' alt='Project Page'></a>
 <a href='https://data.csiro.au/collection/79124'><img src='https://img.shields.io/badge/Dataset_Download-M3GA--Wild-blue' alt='Dataset download'></a>
-<a href='https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild'><img src='https://img.shields.io/badge/Checkpoints-M3GA--Wild-orange?logo=huggingface' alt='Huggingface'></a>
+<a href='https://huggingface.co/CSIRORobotics/M3GA-Wild'><img src='https://img.shields.io/badge/Checkpoints-M3GA--Wild-orange?logo=huggingface' alt='Huggingface'></a>
 </div>
 
 This repository contains supporting scripts for downloading, training, and evaluating methods on **M3GA-Wild**, a large-scale dataset and benchmark for multi-modal ground-to-aerial place recognition in forests.
@@ -45,7 +45,7 @@ Benchmarks are separated into:
 - [LiDAR Place Recognition (LPR) + Multi-Modal Place Recognition (MMPR)](benchmarking/LPR+MMPR/README.md)
 - [Cross-Modal Place Recognition (CMPR)](benchmarking/CMPR/README.md)
 
-Each set of benchmarks has a Pixi environment provided to streamline environment setup. Pre-trained checkpoints used in the M3GA-Wild evaluations can be found on our [HuggingFace page](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild), categorised by modality and low/high altitude LiDAR. Follow the instructions within each README for where to place checkpoints for each set of experiments. 
+Each set of benchmarks has a Pixi environment provided to streamline environment setup. Pre-trained checkpoints used in the M3GA-Wild evaluations can be found on our [HuggingFace page](https://huggingface.co/CSIRORobotics/M3GA-Wild), categorised by modality and low/high altitude LiDAR. Follow the instructions within each README for where to place checkpoints for each set of experiments. 
 
 ### Data Loading and Visualisation
 Instructions on how to load each of the data modalities (RGB Image, Heightmap, 3D Submap) can be found in `example_loaders.py`, and a script to visualise the height maps (ground and CHMv2) can be found in `visualise_heightmap.py`
