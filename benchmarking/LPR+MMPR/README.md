@@ -71,7 +71,7 @@ We provide download links for our fine-tuned checkpoints for each method, place 
 |:-|:-|:-:|
 | HOTFormerLoc | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/hotformerloc_m3ga-wild.pth?download=true) |
 | HOTFormerLoc | LPR (high altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/blob/main/LPR/high_altitude/hotformerloc_m3ga-wild_airborne.pth?download=true) |
-| HOTFLoc++ | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/hotfloc%2B%2B_m3ga-wild_voxel0.4m_stage1.pth?download=true) |
+| HOTFLoc++ | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/hotfloc%2B%2B_m3ga-wild_stage2.pth?download=true) |
 | HOTFLoc++ | LPR (high altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/high_altitude/hotfloc%2B%2B_m3ga-wild_airborne_stage2.pth?download=true) |
 | MinkLoc3Dv2 | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/minkloc3dv2_m3ga-wild.pth?download=true) |
 | MinkLoc3Dv2 | LPR (high altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/high_altitude/minkloc3dv2_m3ga-wild_airborne.pth?download=true) |
