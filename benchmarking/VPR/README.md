@@ -42,13 +42,13 @@ We provide download links for both the author-provided pre-trained checkpoints o
 | Method | Type | Link |
 |:-|:-|:-:|
 |NetVLAD|Pre-trained|Downloaded by training script|
-||Fine-tuned|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/VPR/NetVLAD_pos15m_onlyga_epoch39.ckpt?download=true)|
+||Fine-tuned|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/VPR/NetVLAD_pos15m_onlyga_epoch39.ckpt?download=true)|
 |MixVPR|Pre-trained|[Download](https://huggingface.co/CSIRORobotics/WildCross/resolve/main/VPR/MixVPR/pretrained.pth)|
-||Fine-tuned|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/VPR/MixVPR_pos15m_onlyga_epoch39.ckpt?download=true)|
+||Fine-tuned|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/VPR/MixVPR_pos15m_onlyga_epoch39.ckpt?download=true)|
 |SALAD|Pre-trained|[Download](https://huggingface.co/CSIRORobotics/WildCross/resolve/main/VPR/SALAD/pretrained.pth)|
-||Fine-tuned|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/VPR/SALAD_pos15m_onlyga_epoch39.ckpt?download=true)|
+||Fine-tuned|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/VPR/SALAD_pos15m_onlyga_epoch39.ckpt?download=true)|
 |BoQ|Pre-trained|[Download](https://huggingface.co/CSIRORobotics/WildCross/resolve/main/VPR/BoQ/pretrained.pth)|
-||Fine-tuned|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/VPR/BoQ_pos15m_onlyga_epoch39.ckpt?download=true)|
+||Fine-tuned|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/VPR/BoQ_pos15m_onlyga_epoch39.ckpt?download=true)|
 |AnyLoc|Pre-trained|Downloaded by training script|
 
 ## Training

@@ -4,7 +4,7 @@
 ## M3GA-Wild Experiments
 To run experiments on M3GA-Wild, first follow the installation instructions in [this section](#environment-and-dependencies), but ensure you clone `how` and `cirtorch` into the `third_party/` folder (you may ignore the `export PYTHONPATH=...` steps, as we handle this in the `env-setup.sh` file.) 
 
-To train UMF on M3GA-Wild, we provide an example training script in `example_scripts_m3gawild/train_umf_m3gawild_img288.sh`. To evaluate UMF on M3GA-Wild, we provide an example evaluation script in `example_scripts_m3gawild/eval_umf_m3gawild_img288.sh`. Pre-trained weights can be downloaded from our HuggingFace page, or directly from [this link](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/MMPR/umf_img288_m3ga-wild.pth?download=true), and placed in the `weights/` folder.
+To train UMF on M3GA-Wild, we provide an example training script in `example_scripts_m3gawild/train_umf_m3gawild_img288.sh`. To evaluate UMF on M3GA-Wild, we provide an example evaluation script in `example_scripts_m3gawild/eval_umf_m3gawild_img288.sh`. Pre-trained weights can be downloaded from our HuggingFace page, or directly from [this link](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/MMPR/umf_img288_m3ga-wild.pth?download=true), and placed in the `weights/` folder.
 
 ### Abstract
 

@@ -44,18 +44,18 @@ We provide download links for our fine-tuned checkpoints for each network backbo
 
 | Backbone | Ground Modality | Aerial Modality | Link |
 |:-|:-|:-|:-:|
-|ResNet50|Range Image|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-rangeimage_air-image.pth?download=true)|
-|DinoV2|Range Image|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-rangeimage_air-image_pretrain-wildcross.pth?download=true)|
-|DinoV3|Range Image|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-rangeimage_air-image_pretrain-wildcross.pth?download=true)|
-|ResNet50|Height Map|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-heightmap224_air-image.pth?download=true)|
-|DinoV2|Height Map|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-heightmap224_air-image.pth?download=true)|
-|DinoV3|Height Map|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-heightmap336_air-image.pth?download=true)|
-|ResNet50|Height Map|CHMv2 Height Map|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-heightmap224_air-chmv2.pth?download=true)|
-|DinoV2|Height Map|CHMv2 Height Map|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-heightmap336_air-chmv2.pth?download=true)|
-|DinoV3|Height Map|CHMv2 Height Map|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-heightmap336_air-chmv2.pth?download=true)|
-|ResNet50 (+ HOTFormerLoc) |LiDAR|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-lidar-hotformerloc_air-image_frozen.pth?download=true)|
-|DinoV2 (+ HOTFormerLoc) |LiDAR|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-lidar-hotformerloc_air-image_frozen.pth?download=true)|
-|DinoV3 (+ HOTFormerLoc) |LiDAR|RGB|[Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-lidar-hotformerloc_air-image_frozen.pth?download=true)|
+|ResNet50|Range Image|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-rangeimage_air-image.pth?download=true)|
+|DinoV2|Range Image|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-rangeimage_air-image_pretrain-wildcross.pth?download=true)|
+|DinoV3|Range Image|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-rangeimage_air-image_pretrain-wildcross.pth?download=true)|
+|ResNet50|Height Map|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-heightmap224_air-image.pth?download=true)|
+|DinoV2|Height Map|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-heightmap224_air-image.pth?download=true)|
+|DinoV3|Height Map|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-heightmap336_air-image.pth?download=true)|
+|ResNet50|Height Map|CHMv2 Height Map|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-heightmap224_air-chmv2.pth?download=true)|
+|DinoV2|Height Map|CHMv2 Height Map|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-heightmap336_air-chmv2.pth?download=true)|
+|DinoV3|Height Map|CHMv2 Height Map|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-heightmap336_air-chmv2.pth?download=true)|
+|ResNet50 (+ HOTFormerLoc) |LiDAR|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/resnet50_gnd-lidar-hotformerloc_air-image_frozen.pth?download=true)|
+|DinoV2 (+ HOTFormerLoc) |LiDAR|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov2_gnd-lidar-hotformerloc_air-image_frozen.pth?download=true)|
+|DinoV3 (+ HOTFormerLoc) |LiDAR|RGB|[Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/CMPR/dinov3_gnd-lidar-hotformerloc_air-image_frozen.pth?download=true)|
 
 > **NOTE**: If using any of the HOTFormerLoc variants, you will need to download the original weights pre-trained on Wild-Places from [this link](https://www.dropbox.com/scl/fi/yd94iy9dq6k1m312ifnyx/hotformerloc_wild-places.pth?rlkey=5ndv0p48c7hyjvah90eab1l1e&st=zl1716hh&dl=0). You may also need weights from [WildCross](https://github.com/csiro-robotics/WildCross/) for some of the pre-trained models (e.g. 'dinov2_split_1.pth', 'dinov3_split_1.pth').
 

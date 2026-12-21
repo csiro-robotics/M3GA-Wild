@@ -69,18 +69,18 @@ This will place the required pickles into the M3GA-Wild data directory.
 We provide download links for our fine-tuned checkpoints for each method, place these in [weights/](weights/) in the corresponding [LPR](weights/LPR/) or [MMPR](weights/MMPR/) folders:
 | Method | Modality | Link |
 |:-|:-|:-:|
-| HOTFormerLoc | LPR (low altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/LPR/low_altitude/hotformerloc_m3ga-wild.pth?download=true) |
-| HOTFormerLoc | LPR (high altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/blob/main/LPR/high_altitude/hotformerloc_m3ga-wild_airborne.pth?download=true) |
-| HOTFLoc++ | LPR (low altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/LPR/low_altitude/hotfloc%2B%2B_m3ga-wild_voxel0.4m_stage1.pth?download=true) |
-| HOTFLoc++ | LPR (high altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/LPR/high_altitude/hotfloc%2B%2B_m3ga-wild_airborne_stage2.pth?download=true) |
-| MinkLoc3Dv2 | LPR (low altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/LPR/low_altitude/minkloc3dv2_m3ga-wild.pth?download=true) |
-| MinkLoc3Dv2 | LPR (high altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/LPR/high_altitude/minkloc3dv2_m3ga-wild_airborne.pth?download=true) |
-| EgoNN | LPR (low altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/LPR/low_altitude/egonn_m3ga-wild.pth?download=true) |
-| EgoNN | LPR (high altitude) | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/LPR/high_altitude/egonn_m3ga-wild_airborne.pth?download=true) |
-| MinkLoc++ (ResNet18) | MMPR | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/MMPR/minklocmultimodal_resnet18_m3ga-wild.pth?download=true) |
-| MinkLoc++v2 (ResNet50) | MMPR | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/MMPR/minklocmultimodalv2_resnet50_m3ga-wild.pth?download=true) |
-| MinkLoc++v2 (DINOV2) | MMPR | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/MMPR/minklocmultimodalv2_dinov2_m3ga-wild.pth?download=true) |
-| MinkLoc++v2 (DINOV2 + modal dropout) | MMPR | [Download](https://huggingface.co/EGriffiths-CSIRO/M3GA-Wild/resolve/main/MMPR/minklocmultimodalv2_dinov2_m3ga-wild_modal-dropout.pth?download=true) |
+| HOTFormerLoc | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/hotformerloc_m3ga-wild.pth?download=true) |
+| HOTFormerLoc | LPR (high altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/blob/main/LPR/high_altitude/hotformerloc_m3ga-wild_airborne.pth?download=true) |
+| HOTFLoc++ | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/hotfloc%2B%2B_m3ga-wild_voxel0.4m_stage1.pth?download=true) |
+| HOTFLoc++ | LPR (high altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/high_altitude/hotfloc%2B%2B_m3ga-wild_airborne_stage2.pth?download=true) |
+| MinkLoc3Dv2 | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/minkloc3dv2_m3ga-wild.pth?download=true) |
+| MinkLoc3Dv2 | LPR (high altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/high_altitude/minkloc3dv2_m3ga-wild_airborne.pth?download=true) |
+| EgoNN | LPR (low altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/low_altitude/egonn_m3ga-wild.pth?download=true) |
+| EgoNN | LPR (high altitude) | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/LPR/high_altitude/egonn_m3ga-wild_airborne.pth?download=true) |
+| MinkLoc++ (ResNet18) | MMPR | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/MMPR/minklocmultimodal_resnet18_m3ga-wild.pth?download=true) |
+| MinkLoc++v2 (ResNet50) | MMPR | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/MMPR/minklocmultimodalv2_resnet50_m3ga-wild.pth?download=true) |
+| MinkLoc++v2 (DINOV2) | MMPR | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/MMPR/minklocmultimodalv2_dinov2_m3ga-wild.pth?download=true) |
+| MinkLoc++v2 (DINOV2 + modal dropout) | MMPR | [Download](https://huggingface.co/CSIRORobotics/M3GA-Wild/resolve/main/MMPR/minklocmultimodalv2_dinov2_m3ga-wild_modal-dropout.pth?download=true) |
 
 ## Training and Evaluation
 We provide example scripts for training and evaluating LPR and MMPR models in the `example_scripts_m3gawild/` directory. Ensure the M3GA-Wild dataset has been setup following the instructions in the [root README](../../README.md) first. For other models (LoGG3D-Net, UMF), we provide the altered third party code required to reproduce our experiments in `third_party_experiments/`. Refer to the respective READMEs in that directory for model-specific instructions. 
