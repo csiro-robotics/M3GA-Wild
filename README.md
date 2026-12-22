@@ -11,6 +11,7 @@
 <a href='https://arxiv.org/abs/2609.23003'><img src='https://img.shields.io/badge/arXiv-M3GA--Wild-red?logo=arxiv' alt='Paper arXiv link'></a>
 <a href='https://csiro-robotics.github.io/M3GA-Wild'><img src='https://img.shields.io/badge/Project_Page-M3GA--Wild-green?logo=github' alt='Project Page'></a>
 <a href='https://data.csiro.au/collection/79124'><img src='https://img.shields.io/badge/Dataset_Download-M3GA--Wild-blue' alt='Dataset download'></a>
+<a href='https://www.youtube.com/watch?v=NQTQX6kSM7w'><img src='https://img.shields.io/badge/Video-M3GA--Wild-red?logo=youtube' alt='YouTube Video'></a>
 <a href='https://huggingface.co/CSIRORobotics/M3GA-Wild'><img src='https://img.shields.io/badge/Checkpoints-M3GA--Wild-orange?logo=huggingface' alt='Huggingface'></a>
 </div>
 
